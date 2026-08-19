@@ -12,6 +12,9 @@ div {
 .sidebar {
     display: grid;
     grid-row: 1 / 6;
+    background-color: #0099ff;
+    color: white;
+    font-size: 23px;
 }
 
 .projects {
@@ -39,3 +42,4 @@ div {
 .announcements {
     grid-row: span 2;
 }
+
