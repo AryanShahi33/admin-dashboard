@@ -66,9 +66,9 @@
     display: grid;
     grid-column: span 7;
     align-items: end;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     grid-row: 1/2;
-    padding: 30px;
+    font-size: 2em;
 }
 
 
@@ -80,4 +80,14 @@
 
 .text {
     padding: 30px;
+}
+
+.announcementTitle {
+    display: grid;
+    padding-left: 30px;
+    grid-column: 3/4;
+}
+
+.projectTitle {
+    padding-left: 30px;
 }
