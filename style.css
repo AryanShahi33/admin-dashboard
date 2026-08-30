@@ -87,6 +87,9 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: 10px;
     background-color: white;
     display: grid;
+    grid-template-columns: 60px 1fr;
+    padding: 30px;
+    gap: 15px;
 }
 
 .announcements {
@@ -119,7 +122,7 @@ h1, h2, h3, h4, h5, h6 {
 .trendingTitle {
     display: grid;
     grid-column: 3 /4;
-    grid-row: 5 / 6;
+    grid-row: 6 / 7;
 }
 
 .text {
@@ -141,7 +144,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 img {
-    width: 40px;
+    width: 30px;
     height: 50px;
     color: white;
 }
@@ -155,3 +158,6 @@ img {
     gap: 10px;
 }
 
+.trending > img {
+  width: 100px;
+}
