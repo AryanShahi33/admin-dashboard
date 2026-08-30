@@ -206,3 +206,15 @@ img {
   color: white;
   border: none;
 }
+
+.options > img:first-child {
+  width: 130px;
+}
+
+.icons {
+  display: grid;
+  justify-content: end;
+  align-items: end;
+  grid-template-columns: 50px 50px 50px;
+  padding: 15px;
+}
