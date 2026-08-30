@@ -169,6 +169,8 @@ img {
 .header > input {
     width: 700px;
     height: 40px;
+    background-color: grey;
+    border: none;
     border-radius: 10px;
 }
 
@@ -185,10 +187,19 @@ img {
 
 .lHeader {
   display: grid;
+  gap: 15px;
   grid-template-columns: 100px 800px 150px 150px 150px;
 }
 
 .lHeader > img {
   width: 150px;
+  align-self: center;
   grid-row: span 2;
+}
+
+.lHeader > button {
+  background-color: #0099ff;
+  border-radius: 20px;
+  color: white;
+  border: none;
 }
