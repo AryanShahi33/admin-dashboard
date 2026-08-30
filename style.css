@@ -77,7 +77,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .header {
+    display: grid;
+    padding: 30px;
+    grid-template-columns: 50px 900px 40px 80px 180px;
     grid-column: 2 / 5;
+    grid-gap: 15px;
     background-color: white;
 }
 
@@ -159,5 +163,32 @@ img {
 }
 
 .trending > img {
+    width: 100px;
+}
+
+.header > input {
+    width: 700px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.header > img {
   width: 100px;
+  height: 40px;
+}
+
+.header > p,
+.lHeader > p {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.lHeader {
+  display: grid;
+  grid-template-columns: 100px 800px 150px 150px 150px;
+}
+
+.lHeader > img {
+  width: 150px;
+  grid-row: span 2;
 }
