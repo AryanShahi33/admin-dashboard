@@ -41,6 +41,16 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
+@font-face {
+    font-family: 'Roboto';
+    src: url('Roboto-Regular.woff2') format('woff2'),
+        url('Roboto-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
 
 .container {
     display: grid;
@@ -146,7 +156,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .announcements > * {
-    padding: 30px;
+    padding: 20px;
 }
 
 img {
@@ -219,4 +229,10 @@ img {
   align-items: end;
   grid-template-columns: 50px 50px 50px;
   padding: 15px;
+}
+
+div ,
+p {
+  font-family: "Roboto",serif;
+  font-weight: normal;
 }
