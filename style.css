@@ -97,7 +97,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .announcements {
-    grid-row: 1 / 6;
+    grid-row: 1 / 5;
     grid-column: 3/4;
     border-radius: 10px;
     background-color: white;
@@ -125,8 +125,10 @@ h1, h2, h3, h4, h5, h6 {
 
 .trendingTitle {
     display: grid;
-    grid-column: 3 /4;
-    grid-row: 6 / 7;
+    grid-column: 3/4;
+    grid-row: 5/6;
+    margin-top: 60px;
+    font-size: 2em;
 }
 
 .text {
