@@ -83,7 +83,8 @@ h1, h2, h3, h4, h5, h6 {
     grid-row: span 3;
     background-color: white;
     align-items: top;
-    border-radius: 10px;
+    border-radius: 10px; 
+    border-left: 10px solid orange;
 }
 
 .header {
