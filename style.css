@@ -102,9 +102,10 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: 10px;
     background-color: white;
     display: grid;
-    grid-template-columns: 60px 1fr;
-    padding: 30px;
+    grid-template-columns: 90px 1fr;
+    padding: 20px;
     gap: 15px;
+    align-items: center;
 }
 
 .announcements {
@@ -236,4 +237,16 @@ div ,
 p {
   font-family: "Roboto",system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   font-weight: normal;
+}
+
+.announcements > :nth-child(1),
+.announcements > :nth-child(2) {
+  border-bottom: 1px solid grey;
+}
+
+.pfp {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background-color: grey;
 }
